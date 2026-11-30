@@ -58,7 +58,7 @@ X
     F=windows/runner/main.cpp
     sed -i 's/L"rates"/L"\\u041a\\u0443\\u0440\\u0441 \\u0432\\u0430\\u043b\\u044e\\u0442"/; s/Win32Window::Size size(1280, 720)/Win32Window::Size size(520, 860)/' "$F"
     R=windows/runner/Runner.rc
-    sed -i 's/"FileDescription", "rates"/"FileDescription", "Kurs valyut by kolobas58"/; s/"ProductName", "rates"/"ProductName", "Kurs valyut"/; s/"CompanyName", "club.kolobas58"/"CompanyName", "kolobas58.club"/' "$R"
+    sed -i 's/"FileDescription", "rates"/"FileDescription", "Kurs valyut by kolobas58"/; s/"ProductName", "rates"/"ProductName", "Kurs valyut by kolobas58"/; s/"CompanyName", "club.kolobas58"/"CompanyName", "kolobas58"/' "$R"
     ;;
 esac
 flutter pub get

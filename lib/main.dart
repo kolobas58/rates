@@ -22,7 +22,7 @@ void main() async {
         size: Size(520, 860),
         minimumSize: Size(380, 520),
         center: true,
-        title: 'Курс валют',
+        title: 'Курс валют by kolobas58',
         titleBarStyle: TitleBarStyle.hidden,
         windowButtonVisibility: false,
       ),
@@ -75,7 +75,7 @@ class _RatesAppState extends State<RatesApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Курс валют',
+      title: 'Курс валют by kolobas58',
       debugShowCheckedModeBanner: false,
       // на Linux у окна без рамки края не тянутся сами — даём тянуть за край
       builder: (context, child) => Platform.isLinux ? DragToResizeArea(resizeEdgeSize: 6, child: child!) : child!,
